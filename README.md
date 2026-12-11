@@ -8,7 +8,7 @@ Mechatronics engineering student at Ain Shams University and data analyst. I mod
 
 <a href="https://github.com/Adham-Elgharabawy/pelton-turbine-cad"><img src="assets/pelton_turbine.jpg" width="480" alt="Render of the twin-jet Pelton turbine"></a>
 
-**[Twin-jet Pelton turbine](https://github.com/Adham-Elgharabawy/pelton-turbine-cad)**: a 300 W pico-hydro unit designed in Autodesk Inventor 2026, with a 12-bucket runner, two spear-valve jets, a bevel gearbox and a V-belt drive to a permanent-magnet generator. The repository has renders, A3 drawings, the design calculations and the Dynamic Simulation. *MCT261 team project, Fall 2026.*
+**[Twin-jet Pelton turbine](https://github.com/Adham-Elgharabawy/pelton-turbine-cad)**: a 300 W pico-hydro unit designed in Autodesk Inventor 2026, with a 12-bucket runner, two spear-valve jets, a bevel gearbox and a V-belt drive to a permanent-magnet generator. The repository has renders, A3 drawings, the design calculations and the Dynamic Simulation. *MCT261 team project, Fall 2026.* My part: the runner, housing, tank, pulleys and belt, the assemblies around them, and the Dynamic Simulation.
 
 ## Tools
 
