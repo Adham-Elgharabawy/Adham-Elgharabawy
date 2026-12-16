@@ -20,7 +20,7 @@ A 300 W pico-hydro unit designed in Autodesk Inventor 2026, with a 12-bucket run
 
 <a href="https://github.com/Adham-Elgharabawy/mini-pelton-wheel"><img src="assets/mini_pelton_wheel.jpg" width="480" alt="Render of the 3D-printed mini Pelton wheel"></a>
 
-A separate, 3D-printed Pelton turbine test rig. A 12 V pump jet spins a 20-cup PETG wheel that lifts a bucket of coins: 36.7 mW at 20% turbine efficiency on the measured jet. The repository has the CAD files, renders, test results and report. *Team project, Fall 2026.*
+A separate, 3D-printed Pelton turbine test rig. A 12 V pump jet spins a 20-cup PETG wheel that lifts a bucket of coins: 36.7 mW at 20% turbine efficiency on the measured jet. The repository has the CAD files, renders, test results and final report. *Team project, Fall 2026 (Group 2, Section 3).* Team: Yassin Wael Adel (25P0058), Adham Waleid Elgharabawy (25P0427), Seif Eldin Ashraf (25P0224), Hamza Tamer Nazmy (25P0241), Aly Mohamed Abdelhamid (25P0233).
 
 **[Open the mini Pelton wheel repository](https://github.com/Adham-Elgharabawy/mini-pelton-wheel)**
 
