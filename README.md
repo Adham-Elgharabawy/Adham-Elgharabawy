@@ -6,13 +6,23 @@ Mechatronics engineering student at Ain Shams University. I model machines in CA
 
 ## Projects
 
+### 1. Twin-jet Pelton turbine (MCT261 Computer Aided Drawing)
+
 <a href="https://github.com/Adham-Elgharabawy/pelton-turbine-cad"><img src="assets/pelton_turbine.jpg" width="480" alt="Render of the twin-jet Pelton turbine"></a>
 
-**[Twin-jet Pelton turbine](https://github.com/Adham-Elgharabawy/pelton-turbine-cad)**: a 300 W pico-hydro unit designed in Autodesk Inventor 2026, with a 12-bucket runner, two spear-valve jets, a bevel gearbox and a V-belt drive to a permanent-magnet generator. The repository has renders, A3 drawings, the design calculations and the Dynamic Simulation. *MCT261 team project, Fall 2026.* My part: the runner, housing, tank, pulleys and belt, the assemblies around them, and the Dynamic Simulation.
+A 300 W pico-hydro unit designed in Autodesk Inventor 2026, with a 12-bucket runner, two spear-valve jets, a bevel gearbox and a V-belt drive to a permanent-magnet generator. The repository has renders, A3 drawings, the design calculations and the Dynamic Simulation. *Team project, Fall 2026.* My part: the runner, housing, tank, pulleys and belt, the assemblies around them, and the Dynamic Simulation.
+
+**[Open the twin-jet turbine repository](https://github.com/Adham-Elgharabawy/pelton-turbine-cad)**
+
+---
+
+### 2. Mini Pelton wheel (MEP 213s Thermal & Fluid Physics)
 
 <a href="https://github.com/Adham-Elgharabawy/mini-pelton-wheel"><img src="assets/mini_pelton_wheel.jpg" width="480" alt="Render of the 3D-printed mini Pelton wheel"></a>
 
-**[Mini Pelton wheel](https://github.com/Adham-Elgharabawy/mini-pelton-wheel)**: a 3D-printed Pelton turbine test rig. A 12 V pump jet spins a 20-cup PETG wheel that lifts a bucket of coins: 36.7 mW at 20% turbine efficiency on the measured jet. The repository has the CAD files, renders, test results and report. *MEP 213s team project, Fall 2026.*
+A separate, 3D-printed Pelton turbine test rig. A 12 V pump jet spins a 20-cup PETG wheel that lifts a bucket of coins: 36.7 mW at 20% turbine efficiency on the measured jet. The repository has the CAD files, renders, test results and report. *Team project, Fall 2026.*
+
+**[Open the mini Pelton wheel repository](https://github.com/Adham-Elgharabawy/mini-pelton-wheel)**
 
 ## Tools
 
