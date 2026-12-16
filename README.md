@@ -1,6 +1,6 @@
 # Adham Elgharabawy
 
-Mechatronics engineering student at Ain Shams University and data analyst. I model machines in Autodesk Inventor, test them in simulation and document them so they can be built.
+Mechatronics engineering student at Ain Shams University. I model machines in CAD, test them in simulation and build them, from 3D-printed prototypes to full drawing sets.
 
 **Portfolio website:** [adham-elgharabawy.github.io](https://adham-elgharabawy.github.io)
 
@@ -10,8 +10,12 @@ Mechatronics engineering student at Ain Shams University and data analyst. I mod
 
 **[Twin-jet Pelton turbine](https://github.com/Adham-Elgharabawy/pelton-turbine-cad)**: a 300 W pico-hydro unit designed in Autodesk Inventor 2026, with a 12-bucket runner, two spear-valve jets, a bevel gearbox and a V-belt drive to a permanent-magnet generator. The repository has renders, A3 drawings, the design calculations and the Dynamic Simulation. *MCT261 team project, Fall 2026.* My part: the runner, housing, tank, pulleys and belt, the assemblies around them, and the Dynamic Simulation.
 
+<a href="https://github.com/Adham-Elgharabawy/mini-pelton-wheel"><img src="assets/mini_pelton_wheel.jpg" width="480" alt="Render of the 3D-printed mini Pelton wheel"></a>
+
+**[Mini Pelton wheel](https://github.com/Adham-Elgharabawy/mini-pelton-wheel)**: a 3D-printed Pelton turbine test rig. A 12 V pump jet spins a 20-cup PETG wheel that lifts a bucket of coins: 36.7 mW at 20% turbine efficiency on the measured jet. The repository has the CAD files, renders, test results and report. *MEP 213s team project, Fall 2026.*
+
 ## Tools
 
 **Engineering design:** Autodesk Inventor (parts, assemblies, Frame Generator, Design Accelerator, Content Center, Dynamic Simulation, drawings)
 
-**Data and analytics:** Python (pandas), Power BI and DAX, Azure Blob Storage, Docker, Airflow, Google Apps Script, Looker Studio
+**Making and electronics:** 3D printing (PETG), Fusion 360, CNC machining, Logisim and Tinkercad, C++
